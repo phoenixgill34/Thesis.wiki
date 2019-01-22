@@ -1,1 +1,1 @@
-# Master's Thesis (Worcester Polytechnic Institute)
+# Master's Thesis
