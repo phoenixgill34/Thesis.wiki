@@ -1,1 +1,1 @@
-Welcome to the Thesis wiki!
+# Master's Thesis submitted to Worcester Polytechnic Institute
